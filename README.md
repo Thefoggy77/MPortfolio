@@ -1,6 +1,6 @@
 # Thefoggy | Electronics Portfolio
 
-Student portfolio of Mansouri Mohamed Amine, Electronic Engineering (Licence, 2023-2026) at USTHB, Algiers.
+Student portfolio of Mansouri Mohamed Amine, Electronic Engineering (Bachelor's degree, 2023-2026) at USTHB, Algiers.
 
 I design connected devices end to end: schematic and PCB, firmware, then a 3D-printed enclosure.
 
