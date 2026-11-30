@@ -1,6 +1,8 @@
 # Thefoggy | Electronics Portfolio
 
-Student portfolio of Mansouri Mohamed Amine, Electronic Engineering (Bachelor's degree, 2023-2026) at USTHB, Algiers.
+Student portfolio of Mansouri Mohamed Amine: Embedded systems engineering Master's student:
+       Electronic Engineering (Bachelor's degree, 2023-2026) at USTHB, Algiers.
+
 
 I design connected devices end to end: schematic and PCB, firmware, then a 3D-printed enclosure.
 
@@ -24,6 +26,14 @@ Development board designed in KiCad.
 - ESP32-S3-MINI-1-N8, USB-C with ESD protection, 3.3 V LDO
 - BME280 temperature/humidity sensor, RGB LED, SPI and programming headers
 - Schematic, PCB layout and BOM included
+
+### 04 - Texas Instruments MSPM0 Board
+Development board built around the TI MSPM0G3507, designed in KiCad.
+- USB-C input with USBLC6-2 ESD protection and an SPX3819 3.3 V LDO
+- CH340E USB-to-UART bridge, 8 MHz crystal, Tag-Connect TC2030 footprint for SWD programming
+- LIS2DH accelerometer on I2C with two interrupt lines
+- 2-layer board, 53 x 25.25 mm, with BOM, placement file and Gerbers prepared for JLCPCB assembly
+- Schematic, KiCad source, interactive BOM and STEP model included
 
 ## Tools
 KiCad, EasyEDA, Autodesk Fusion 3D, LTSpice, Arduino IDE, QMK/VIA, Wokwi, CCStudio. 
