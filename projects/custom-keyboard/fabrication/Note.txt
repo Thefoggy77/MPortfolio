@@ -1,0 +1,17 @@
+Compatible Keycaps (1U R2 Profile, Cherry MX Mount)
+SparkFun PRT-15306 (Cherry MX Keycap - R2, Translucent).
+                _match the 1U R2 profile_
+
+Any single, non-legend keycap marked as 1U R2 Cherry Profile.
+
+Keycaps from sets that include 1U R2 keys and are advertised as Cherry Profile.
+
+Brands that offer these profiles: GMK, Ducky, Keychron, KBDFans PBTfans.
+
+Any keycap designed for a Cherry MX switch or an MX-style switch ( Gateron, Kailh, Outemu) 
+
+compatible with:
+SparkFun PRT-15306
+GMK Monochrome R2
+Cherry Profile 1u R2 Blank Thick PBT
+Ducky Mico 132 Key Cherry Profile 
