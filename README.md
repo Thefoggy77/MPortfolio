@@ -35,11 +35,22 @@ Development board built around the TI MSPM0G3507, designed in KiCad.
 - 2-layer board, 53 x 25.25 mm, with BOM, placement file and Gerbers prepared for JLCPCB assembly
 - Schematic, KiCad source, interactive BOM and STEP model included
 
+### 05 - [Desky](https://github.com/Thefoggy77/Desky) · Smart Clock AI Assistant
+ESP32-C3 firmware based on zclaw that chats through Telegram and sends messages to an ESPTimeCast clock.
+- Supports OpenRouter, OpenAI and Anthropic; clock messages are limited to 120 characters
+- Adds clock controls for timers and alarms
+- Includes a prebuilt firmware image and setup script for Wi-Fi, AI provider and Telegram settings
+
 ## Tools
 KiCad, EasyEDA, Autodesk Fusion 3D, LTSpice, Arduino IDE, QMK/VIA, Wokwi, CCStudio. 
 
 ## Contact
 - Student email: mohamedamine-mansouri@etu.usthb.dz
 - Email: mohamed2810.dz@gmail.com
+
+## Website build and deployment
+Keep `index.html` as the unchanged source page. Run `python scripts/build_site.py` to generate `dist/`: the build moves its inline CSS and scripts into `assets/`, and loads the existing interactive BOM files from `projects/` while preserving their `srcdoc` iframe context. Run `python -m unittest discover -s tests -v` to validate the generated page.
+
+The GitHub Actions workflow deploys `dist/` to GitHub Pages when changes are pushed to `main`. Set the repository's Pages source to **GitHub Actions** in Settings > Pages.
 
 © Mansouri Mohamed Amine. All rights reserved.
