@@ -42,4 +42,9 @@ KiCad, EasyEDA, Autodesk Fusion 3D, LTSpice, Arduino IDE, QMK/VIA, Wokwi, CCStud
 - Student email: mohamedamine-mansouri@etu.usthb.dz
 - Email: mohamed2810.dz@gmail.com
 
+## Website build and deployment
+Keep `index.html` as the unchanged source page. Run `python scripts/build_site.py` to generate `dist/`: the build moves its inline CSS and scripts into `assets/`, and loads the existing interactive BOM files from `projects/` while preserving their `srcdoc` iframe context. Run `python -m unittest discover -s tests -v` to validate the generated page.
+
+The GitHub Actions workflow deploys `dist/` to GitHub Pages when changes are pushed to `main`. Set the repository's Pages source to **GitHub Actions** in Settings > Pages.
+
 © Mansouri Mohamed Amine. All rights reserved.
