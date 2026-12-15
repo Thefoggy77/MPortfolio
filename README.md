@@ -35,6 +35,12 @@ Development board built around the TI MSPM0G3507, designed in KiCad.
 - 2-layer board, 53 x 25.25 mm, with BOM, placement file and Gerbers prepared for JLCPCB assembly
 - Schematic, KiCad source, interactive BOM and STEP model included
 
+### 05 - [Desky](https://github.com/Thefoggy77/Desky) · Smart Clock AI Assistant
+ESP32-C3 firmware based on zclaw that chats through Telegram and sends messages to an ESPTimeCast clock.
+- Supports OpenRouter, OpenAI and Anthropic; clock messages are limited to 120 characters
+- Adds clock controls for timers and alarms
+- Includes a prebuilt firmware image and setup script for Wi-Fi, AI provider and Telegram settings
+
 ## Tools
 KiCad, EasyEDA, Autodesk Fusion 3D, LTSpice, Arduino IDE, QMK/VIA, Wokwi, CCStudio. 
 
